@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.about-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.about-text h1 span {
+    color: red;
+}
+
+.about-text p {
+    margin-top: 10%;
+    background: #e8f1ff;
+    padding: 20px;
+    border-left: 4px solid red;
+    border-radius: 6px;
+    line-height: 1.8;
+    max-width: 80%;
+}
+
+.image-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.image-grid img {
+    margin-top: 10%;
+    width: 600px;
+    height: 564px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.mission-container {
+    position: relative;
+    width: 100%;
+}
+
+.mission-img {
+    width: 100%;
+    display: block;
+}
+
+.mission-text {
+    position: absolute;
+    top: 50%;          
+    left: 30%;         
+    transform: translateY(-50%);
+    color: white;
+    max-width: 40%;
+    background: transparent; 
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.mission-text h2 {
+    text-align: center;
+    margin: 0 0 10px 0;
+    font-size: 32px;
+}
+
+.mission-text p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+

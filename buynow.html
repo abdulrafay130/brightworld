@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Now</title>
+  <link rel="stylesheet" href="buynow.css">
+</head>
+<body>
+
+  <form class="buy-form">
+    <h2>Buy Now</h2>
+
+    <label>Full Name</label>
+    <input type="text" placeholder="Enter your name" pattern="[a-z A-Z] {3,} " title="Match with pattern" required="red" />
+
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email" required="required" pattern="[a-z 1-9 ]{@}" />
+
+    <label>Product</label>
+    <select required>
+      <option value="">Select Product</option>
+      <option>Bulbs</option>
+      <option>Spot Lights</option>
+      <option>Decoration Lights</option>
+      <option>Smart Light</option>
+    </select>
+
+    
+
+    <label>Payment Method</label>
+    <select id="payment" required>
+      <option value="">Choose Payment Method</option>
+      <option value="cod">Cash on Delivery</option>
+      <option value="online">Online Payment</option>
+    </select>
+
+    <button type="button" onclick="showPayment()">Buy Now</button>
+
+    <div id="paymentBox">
+      <p class="confirm-title">Confirm Payment</p>
+      <p id="paymentText"></p>
+      <button type="submit" class="confirm-btn">Confirm Order</button>
+    </div>
+
+    <div class="secure">100% <span>Secure</span> Payment</div>
+  </form>
+
+  <script>
+    function showPayment() {
+      const method = document.getElementById('payment').value;
+      const box = document.getElementById('paymentBox');
+      const text = document.getElementById('paymentText');
+
+      if (!method) {
+        alert('Please select a payment method');
+        return;
+      }
+
+      box.style.display = 'block';
+
+      if (method === 'cod') {
+        text.innerText =
+          'You selected Cash on Delivery. Pay when the product arrives.';
+      } else {
+        text.innerText =
+          'You selected Online Payment. A payment link will be sent to your email. If your payment will not be sent, the order will be cancelled.';
+      }
+    }
+    alert("You selected Cash on Delivery. Pay when the product arrives.");
+  </script>
+
+</body>
+</html>

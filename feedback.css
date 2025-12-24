@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Montserrat, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+
+  background-image: url("./Images/background-feedback.avif"); 
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+.review-box {
+  width: 100%;
+  max-width: 430px;
+  padding: 25px;
+  border-radius: 18px;
+
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.review-box h2 {
+  font-size: 28px;
+  color: white;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: red;
+  transform: scale(1.04);
+}
+
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.stars span {
+  font-size: 34px;
+  cursor: pointer;
+  color: rgba(255,255,255,0.45);
+  transition: 0.3s;
+}
+
+.stars span.active,
+.stars span:hover {
+  color: gold;
+  text-shadow: 0 0 10px gold;
+}
+
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  background: rgba(255,255,255,0.25);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 10px;
+
+  outline: none;
+  font-size: 15px;
+}
+
+textarea {
+  height: 110px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+input:focus,
+textarea:focus {
+  border-color: white;
+  background: rgba(255,255,255,0.35);
+}
+
+
+.hidden {
+  display: none;
+}
+
+
+@media (max-width: 480px) {
+  .review-box {
+    padding: 20px;
+    max-width: 95%;
+  }
+
+  .review-box h2 {
+    font-size: 24px;
+  }
+
+  .stars span {
+    font-size: 28px;
+  }
+}

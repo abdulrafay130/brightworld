@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="Contact Us.css">
+</head>
+<body>
+   
+    <h1 class="help">Contact Us</h1>
+
+
+    <div class="text-container">
+        <h2>We are here to help you!</h2>
+    <pre class="text-container1">         
+    Let us know how we can serve you.
+    Use the contact form to email us
+    or select from the topics below 
+    that best fit your needs.It's an
+    honor to support you in your journey
+    towards better health. </pre>
+    </div>   
+
+<div class="contact-container">
+    <h1>Contact Us</h1>
+    <form onsubmit="sendMsg(event)">
+
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+ 
+        <label for="email">Contact Number</label>
+        <input type="text" id="number" placeholder="Enter your Contact Number" required>
+        
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<script>
+function sendMsg(e) {
+    e.preventDefault();
+    alert("✅ Your message has been sent!");
+}
+</script>
+
+
+</body>
+</html>
